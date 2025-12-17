@@ -1,0 +1,20 @@
+{
+  "name": "raveendra-babu-mathematics",
+  "version": "1.0.0",
+  "description": "Educational website for Dr. Raveendra Babu's BCA Mathematics course",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "dev": "python -m http.server 8080",
+    "deploy": "echo 'Follow DEPLOYMENT.md instructions to deploy to GitHub Pages'"
+  },
+  "keywords": [
+    "education",
+    "mathematics",
+    "bca",
+    "notes",
+    "academic"
+  ],
+  "author": "Dr. Raveendra Babu",
+  "license": "MIT"
+}
