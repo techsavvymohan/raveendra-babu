@@ -1,0 +1,44 @@
+# GitHub Deployment Instructions
+
+Follow these steps to deploy your website to GitHub Pages:
+
+## Step 1: Create a GitHub Repository
+
+1. Go to https://github.com and sign in to your account
+2. Click the "+" icon in the top right corner
+3. Select "New repository"
+4. Enter repository name: raveendra-babu-mathematics
+5. Set visibility to "Public"
+6. DO NOT initialize with a README
+7. Click "Create repository"
+
+## Step 2: Connect Your Local Repository to GitHub
+
+Replace "YOUR_USERNAME" with your actual GitHub username in the command below:
+
+git remote add origin https://github.com/YOUR_USERNAME/raveendra-babu-mathematics.git
+
+## Step 3: Push Your Code to GitHub
+
+Run these commands:
+
+git branch -M main
+git push -u origin main
+
+## Step 4: Enable GitHub Pages
+
+1. Go to your repository on GitHub
+2. Click "Settings" tab
+3. Scroll down to "Pages" in the left sidebar
+4. Under "Source", select:
+   - Branch: main
+   - Folder: / (root)
+5. Click "Save"
+6. Wait 1-2 minutes for deployment
+
+## Step 5: Access Your Website
+
+Your website will be available at:
+https://YOUR_USERNAME.github.io/raveendra-babu-mathematics/
+
+Replace YOUR_USERNAME with your actual GitHub username.
