@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raveendra Babu - BCA Mathematics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Raveendra Babu</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="pages/notes.html">Notes</a></li>
+                    <li><a href="pages/about.html">About</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                    <li><a href="pages/login.html" class="login-btn">🔒 Admin Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content animate-on-scroll">
+                <h2>Welcome BCA Mathematics Students</h2>
+                <p>Access structured, easy-to-understand notes prepared by Dr. Raveendra Babu.</p>
+                <div class="cta-buttons">
+                    <a href="pages/notes.html" class="btn primary-btn" data-target="#quick-sections">📘 View Notes</a>
+                    <a href="pages/notes.html#semesters" class="btn secondary-btn" data-target="#about-section">📂 Browse by Semester</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section with Profile Photo -->
+    <section class="about-home" id="about-section">
+        <div class="container">
+            <h2 class="section-title">About Dr. Raveendra Babu</h2>
+            <div class="about-home-content">
+                <div class="profile-photo animate-on-scroll">
+                    <img src="pictures/Raveendrababu.jpg" alt="Dr. Raveendra Babu">
+                </div>
+                <div class="profile-info animate-on-scroll">
+                    <h3>Dr. Raveendra Babu A.</h3>
+                    <p class="credentials">Faculty in Mathematics – Prestige Institute of Management, Gwalior</p>
+                    <p class="degrees">M.Sc, Ph.D (Mathematics)</p>
+                    <p class="bio">With over 17 years of experience teaching BCA, BBA, and MBA students, Dr. Raveendra Babu specializes in making complex mathematical concepts accessible and understandable. His expertise spans Mathematical Modelling, Ecology, Statistics, and Operations Research.</p>
+                    <blockquote>
+                        <p>"My goal is to make mathematical thinking simple, structured, and accessible for every learner."</p>
+                    </blockquote>
+                    <a href="pages/about.html" class="btn secondary-btn" data-target="#quick-sections">Learn More About Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Sections -->
+    <section class="quick-sections" id="quick-sections">
+        <div class="container">
+            <div class="section-grid">
+                <div class="section-card animate-on-scroll">
+                    <div class="icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Latest Notes</h3>
+                    <p>Check out our most recently uploaded study materials.</p>
+                    <a href="pages/notes.html#latest" class="btn-link">View Latest →</a>
+                </div>
+                
+                <div class="section-card animate-on-scroll delay-1">
+                    <div class="icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>All Subjects</h3>
+                    <p>Browse our complete collection of mathematics subjects.</p>
+                    <a href="pages/notes.html" class="btn-link">Browse Subjects →</a>
+                </div>
+                
+                <div class="section-card animate-on-scroll delay-2">
+                    <div class="icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Mathematics Concepts</h3>
+                    <p>Explore key mathematical concepts explained simply.</p>
+                    <a href="pages/notes.html#concepts" class="btn-link">Learn Concepts →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Creative Syllabus Button Section -->
+    <section class="syllabus-preview">
+        <div class="container">
+            <div class="syllabus-preview-content">
+                <h2>📚 BCA Mathematics Curriculum</h2>
+                <p>Discover the complete syllabus for all four semesters</p>
+                <button id="syllabus-toggle" class="play-button">
+                    <span class="play-icon">▶</span>
+                    <span class="button-text">Look at the Syllabus</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mathematics Syllabus Section (Initially Hidden) -->
+    <section class="syllabus-section hidden" id="syllabus-section">
+        <div class="container">
+            <h2 class="section-title">BCA Mathematics Syllabus (2022-2026)</h2>
+            <div class="syllabus-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="sem1">Semester 1</button>
+                    <button class="tab-btn" data-tab="sem2">Semester 2</button>
+                    <button class="tab-btn" data-tab="sem3">Semester 3</button>
+                    <button class="tab-btn" data-tab="sem4">Semester 4</button>
+                </div>
+                
+                <!-- Semester 1 Content -->
+                <div class="tab-content active" id="sem1">
+                    <div class="course-info">
+                        <h3>BCA-103: Mathematics-I (Discrete Mathematics)</h3>
+                    </div>
+                    <div class="units-grid">
+                        <div class="unit-card">
+                            <h4>Unit 1</h4>
+                            <ul>
+                                <li>Propositions and logical connectives</li>
+                                <li>Truth tables, tautology and contradiction</li>
+                                <li>Logical equivalence</li>
+                                <li>Set theory: sets, subsets, operations</li>
+                                <li>De-Morgan’s laws</li>
+                                <li>Cartesian product of sets</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 2</h4>
+                            <ul>
+                                <li>Relations and types of relations</li>
+                                <li>Equivalence relations and equivalence classes</li>
+                                <li>Functions and types of functions</li>
+                                <li>Inverse and composition of functions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 3</h4>
+                            <ul>
+                                <li>Boolean algebra and its properties</li>
+                                <li>Disjunctive and conjunctive normal forms</li>
+                                <li>Graph theory: graphs, paths and circuits</li>
+                                <li>Trees and spanning trees</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 4</h4>
+                            <ul>
+                                <li>Matrices and matrix operations</li>
+                                <li>Elementary transformations</li>
+                                <li>Rank and nullity of a matrix</li>
+                                <li>Canonical and normal form of a matrix</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 5</h4>
+                            <ul>
+                                <li>System of linear equations</li>
+                                <li>Eigen values and eigen vectors</li>
+                                <li>Cayley-Hamilton theorem</li>
+                                <li>Inverse of matrix using Cayley-Hamilton theorem</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Semester 2 Content -->
+                <div class="tab-content" id="sem2">
+                    <div class="course-info">
+                        <h3>BCA-203: Mathematics-II (Calculus)</h3>
+                    </div>
+                    <div class="units-grid">
+                        <div class="unit-card">
+                            <h4>Unit 1</h4>
+                            <ul>
+                                <li>Successive differentiation</li>
+                                <li>Leibnitz theorem</li>
+                                <li>Taylor and Maclaurin series</li>
+                                <li>Curve tracing</li>
+                                <li>Asymptotes</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 2</h4>
+                            <ul>
+                                <li>Functions of several variables</li>
+                                <li>Limits, continuity and differentiability</li>
+                                <li>Partial derivatives</li>
+                                <li>Euler’s theorem</li>
+                                <li>Mean value theorem</li>
+                                <li>Taylor’s theorem for two variables</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 3</h4>
+                            <ul>
+                                <li>Envelope of curves</li>
+                                <li>Maxima and minima of functions of two variables</li>
+                                <li>Saddle points</li>
+                                <li>Lagrange’s multiplier method</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 4</h4>
+                            <ul>
+                                <li>Differential equations of first order and first degree</li>
+                                <li>Homogeneous differential equations</li>
+                                <li>Linear differential equations</li>
+                                <li>Bernoulli’s equation</li>
+                                <li>Exact differential equations</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 5</h4>
+                            <ul>
+                                <li>Linear differential equations of higher order</li>
+                                <li>Differential equations with constant coefficients</li>
+                                <li>Simultaneous differential equations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Semester 3 Content -->
+                <div class="tab-content" id="sem3">
+                    <div class="course-info">
+                        <h3>BCA-303: Mathematics-III (Numerical Methods)</h3>
+                    </div>
+                    <div class="units-grid">
+                        <div class="unit-card">
+                            <h4>Unit 1</h4>
+                            <ul>
+                                <li>Errors in numerical computation</li>
+                                <li>Solution of algebraic and transcendental equations</li>
+                                <li>Bisection method</li>
+                                <li>Newton-Raphson method</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 2</h4>
+                            <ul>
+                                <li>Interpolation</li>
+                                <li>Newton forward interpolation</li>
+                                <li>Newton backward interpolation</li>
+                                <li>Lagrange interpolation</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 3</h4>
+                            <ul>
+                                <li>Numerical differentiation</li>
+                                <li>Numerical integration</li>
+                                <li>Trapezoidal rule</li>
+                                <li>Simpson’s one-third rule</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 4</h4>
+                            <ul>
+                                <li>Solution of linear equations</li>
+                                <li>Gauss elimination method</li>
+                                <li>Gauss-Seidel method</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 5</h4>
+                            <ul>
+                                <li>Numerical solution of differential equations</li>
+                                <li>Euler’s method</li>
+                                <li>Runge-Kutta methods</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Semester 4 Content -->
+                <div class="tab-content" id="sem4">
+                    <div class="course-info">
+                        <h3>BCA-403: Mathematics-IV (Statistical Methods)</h3>
+                    </div>
+                    <div class="units-grid">
+                        <div class="unit-card">
+                            <h4>Unit 1</h4>
+                            <ul>
+                                <li>Measures of central tendency</li>
+                                <li>Mean</li>
+                                <li>Median</li>
+                                <li>Mode</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 2</h4>
+                            <ul>
+                                <li>Measures of dispersion</li>
+                                <li>Range</li>
+                                <li>Variance</li>
+                                <li>Standard deviation</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 3</h4>
+                            <ul>
+                                <li>Probability theory</li>
+                                <li>Random variables</li>
+                                <li>Probability distributions</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 4</h4>
+                            <ul>
+                                <li>Correlation</li>
+                                <li>Regression analysis</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="unit-card">
+                            <h4>Unit 5</h4>
+                            <ul>
+                                <li>Time series analysis</li>
+                                <li>Index numbers</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="animate-on-scroll">
+        <div class="container">
+            <p>&copy; 2025 Raveendra Babu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/animation.js"></script>
+</body>
+</html>

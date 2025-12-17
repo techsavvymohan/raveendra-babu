@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Upload Notes</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Raveendra Babu</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="notes.html">Notes</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="login-btn">🔒 Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>🧑‍💻 Admin Panel</h1>
+            <p>Upload and manage educational notes</p>
+        </div>
+    </section>
+
+    <!-- Admin Content -->
+    <section class="admin-content">
+        <div class="container">
+            <div class="admin-container">
+                <div class="upload-form-container">
+                    <h2>Upload New Note</h2>
+                    <form id="uploadForm">
+                        <div class="form-group">
+                            <label for="noteTitle">Note Title</label>
+                            <input type="text" id="noteTitle" name="noteTitle" required placeholder="Enter note title">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="mathematics">Mathematics</option>
+                                    <option value="statistics">Statistics</option>
+                                    <option value="business-maths">Business Maths</option>
+                                    <option value="operations-research">Operations Research</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="semester">Semester</label>
+                                <select id="semester" name="semester" required>
+                                    <option value="">Select Semester</option>
+                                    <option value="1">Semester 1</option>
+                                    <option value="2">Semester 2</option>
+                                    <option value="3">Semester 3</option>
+                                    <option value="4">Semester 4</option>
+                                    <option value="5">Semester 5</option>
+                                    <option value="6">Semester 6</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="fileType">File Type</label>
+                            <select id="fileType" name="fileType" required>
+                                <option value="">Select File Type</option>
+                                <option value="pdf">PDF Document</option>
+                                <option value="ppt">PowerPoint Presentation</option>
+                                <option value="video">Video Lecture</option>
+                                <option value="doc">Word Document</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="fileUpload">Upload File</label>
+                            <input type="file" id="fileUpload" name="fileUpload" required>
+                            <p class="file-note">Supported formats: PDF, PPT, DOC, MP4 (Max size: 50MB)</p>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="description">Short Description</label>
+                            <textarea id="description" name="description" rows="4" placeholder="Briefly describe the content of this note..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn primary-btn">Upload Note</button>
+                    </form>
+                </div>
+                
+                <div class="preview-section">
+                    <h2>Note Preview</h2>
+                    <div class="preview-card">
+                        <div class="preview-header">
+                            <span class="subject-tag">Subject</span>
+                        </div>
+                        <h3 id="previewTitle">Note Title Preview</h3>
+                        <p class="upload-date">Uploaded on: <span id="previewDate">Today</span></p>
+                        <p id="previewDescription">Note description will appear here...</p>
+                        <div class="preview-actions">
+                            <button class="btn secondary-btn">📄 View</button>
+                            <button class="btn secondary-btn">⬇ Download</button>
+                        </div>
+                    </div>
+                    
+                    <div class="manage-notes">
+                        <h3>Manage Existing Notes</h3>
+                        <div class="notes-list">
+                            <div class="note-item">
+                                <div class="note-info">
+                                    <h4>Probability & Distribution Notes</h4>
+                                    <p>Statistics • Semester 3</p>
+                                </div>
+                                <div class="note-actions-admin">
+                                    <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                            
+                            <div class="note-item">
+                                <div class="note-info">
+                                    <h4>Calculus Fundamentals</h4>
+                                    <p>Mathematics • Semester 1</p>
+                                </div>
+                                <div class="note-actions-admin">
+                                    <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                    <button class="btn-icon"><i class="fas fa-trash"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Raveendra Babu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/animation.js"></script>
+    <script>
+        // Check if user is logged in
+        document.addEventListener('DOMContentLoaded', function() {
+            const isLoggedIn = localStorage.getItem('isAdminLoggedIn');
+            
+            if (!isLoggedIn) {
+                // Redirect to login page if not authenticated
+                window.location.href = 'login.html';
+            }
+            
+            // Handle logout
+            document.querySelector('.login-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                localStorage.removeItem('isAdminLoggedIn');
+                window.location.href = 'login.html';
+            });
+        });
+    </script>
+</body>
+</html>
